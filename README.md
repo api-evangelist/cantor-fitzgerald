@@ -1,4 +1,4 @@
-# Cantor Fitzgerald (cantor-fitzgerald)
+# Cantor Fitzgerald
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,119 +66,120 @@
 
 Cantor Fitzgerald, L.P. is a privately held global financial services firm founded in 1945 by Bernard Gerald Cantor and John Fitzgerald, headquartered in New York with more than 12,000 employees across 60+ offices in 20+ countries. The firm is a U.S. Federal Reserve primary dealer and operates investment banking, fixed-income and equities trading, prime brokerage, commercial real-estate lending (CCRE / Cantor Fitzgerald Income Trust), asset management, a SPAC franchise (Cantor Equity Partners), and corporate-venture investing (Cantor Ventures, Hollywood Stock Exchange). Cantor spun out its voice-brokerage business in 2004 to form BGC Partners (now BGC Group, NASDAQ: BGC), which in turn acquired Newmark in 2011 and spun it out as Newmark Group (NASDAQ: NMRK) in 2017. Long-time chairman/CEO Howard Lutnick became the 41st U.S. Secretary of Commerce on February 18, 2025; his sons Brandon and Kyle Lutnick assumed chairman and executive vice chairman roles, with Pascal Bandelier, Sage Kelly, and Christian Wall serving as co-CEOs. Cantor has no public developer portal — all electronic-trading, market-data, and prime-brokerage connectivity is delivered B2B under institutional client agreements; the closest public data surface is Fenics Market Data, sold by BGC affiliate Fenics under negotiated entitlement.
 
-**URL:** [Visit APIs.json URL](https://raw.githubusercontent.com/api-evangelist/cantor-fitzgerald/refs/heads/main/apis.yml)
+**Areas:** Financial Services · Investment Banking · Prime Brokerage · Fixed Income · Stocks · Real Estate Finance · Market Data · SPAC
 
-## Scope
+## Cantor Fitzgerald on APIs.io
 
-- **Type:** Index
-- **Position:** Consumer
-- **Access:** 3rd-Party
+Everything profiled for Cantor Fitzgerald is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cantor-fitzgerald/](https://apis.io/providers/cantor-fitzgerald/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (9)
 
-- Financial Services, Investment Banking, Prime Brokerage, Fixed Income, Equities, Real Estate Finance, Market Data, SPAC
+- [Cantor Fitzgerald](https://apis.io/apis/cantor-fitzgerald/cantor-fitzgerald/) — Cantor Fitzgerald, L.P. is a privately held global financial services firm founded in 1945. It is a U.S. Federal Reserve primary dealer in U.S. government…
+- [Cantor Prime Services](https://apis.io/apis/cantor-fitzgerald/cantor-prime-services/) — Cantor Prime Services is the firm's multi-asset prime-brokerage platform launched in 2009, offering custody, securities lending, financing, and capital…
+- [Cantor Commercial Real Estate (CCRE)](https://apis.io/apis/cantor-fitzgerald/cantor-commercial-real-estate/) — Cantor Commercial Real Estate, launched in 2010, originates fixed- and floating-rate commercial mortgages and operates as a CMBS issuer and special…
+- [Cantor Equity Partners (SPAC Platform)](https://apis.io/apis/cantor-fitzgerald/cantor-equity-partners/) — Cantor Equity Partners is Cantor Fitzgerald's blank-check / SPAC vehicle franchise (Cantor Equity Partners I, "CEP"; Cantor Equity Partners II; Cantor…
+- [Cantor Ventures](https://apis.io/apis/cantor-fitzgerald/cantor-ventures/) — Cantor Ventures is the firm's corporate-venture and enterprise-development arm, incubating financial-services, technology, and gaming businesses (including…
+- [BGC Group (Affiliated)](https://apis.io/apis/cantor-fitzgerald/bgc-group/) — BGC Group, Inc. (NASDAQ: BGC) was formed in 2004 when Cantor Fitzgerald spun out its voice-brokerage business and remains affiliated through common…
+- [Fenics Market Data (BGC)](https://apis.io/apis/cantor-fitzgerald/fenics-market-data/) — Fenics Market Data (FMD) is the "exclusive distributor of data for BGC Group, Inc. (NASDAQ: BGC) and its affiliates, a global brokerage group serving the…
+- [Newmark Group (Affiliated)](https://apis.io/apis/cantor-fitzgerald/newmark-group/) — Newmark Group (NASDAQ: NMRK) is a commercial real-estate advisory and services firm acquired by BGC Partners in October 2011 and spun out as a separate…
+- [Hollywood Stock Exchange](https://apis.io/apis/cantor-fitzgerald/hollywood-stock-exchange/) — Hollywood Stock Exchange, founded in 1996 and owned by Cantor Fitzgerald, is "the world's virtual entertainment stock market" — a play-money prediction…
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-05-19
-- **Modified:** 2026-05-23
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## Common Properties
+#### JSON-LD (1)
 
-- [Homepage](https://www.cantor.com)
-- [LinkedIn](https://www.linkedin.com/company/cantor-fitzgerald)
+Linked-data contexts for the provider's vocabulary.
 
-## APIs
+- [Cantor Fitzgerald Context](https://apis.io/jsonld/cantor-fitzgerald/cantor-fitzgerald-context/)
 
-### Cantor Fitzgerald
-The flagship private institutional financial services firm. U.S. Federal Reserve primary dealer; offers investment banking, fixed-income and equities trading, prime brokerage, research, and asset management. No public developer API or developer portal — all connectivity is institutional and agreement-bound.
+#### Vocabulary (1)
 
-**Human URL:** [https://www.cantor.com](https://www.cantor.com)
+The provider's domain terms, defined.
 
-#### Tags
-Financial Services, Investment Banking, Prime Brokerage, Fixed Income, Equities, Real Estate Finance
+- [Cantor Fitzgerald Vocabulary](https://apis.io/vocabularies/cantor-fitzgerald/cantor-fitzgerald-vocabulary/)
 
-#### Properties
-- [Homepage](https://www.cantor.com)
+#### Security (2)
 
-### Cantor Prime Services
-Multi-asset prime-brokerage platform launched in 2009. Custody, securities lending, financing, and capital introduction to hedge funds and asset managers. Connectivity via institutional FIX sessions.
+Authentication, trust centre, and vulnerability disclosure.
 
-**Human URL:** [https://www.cantor.com](https://www.cantor.com)
+- [Cantor Fitzgerald Domain Security](https://apis.io/security/cantor-fitzgerald/cantor-fitzgerald-domain-security/)
+- [Cantor Fitzgerald Vulnerability Disclosure](https://apis.io/security/cantor-fitzgerald/cantor-fitzgerald-vulnerability-disclosure/)
 
-#### Tags
-Prime Brokerage, Equities, Securities Lending, Financial Services
+#### Plans and pricing (1)
 
-### Cantor Commercial Real Estate (CCRE)
-Real-estate finance arm launched in 2010; originates fixed- and floating-rate commercial mortgages and operates as a CMBS issuer and special servicer. Affiliated with Cantor Fitzgerald Income Trust.
+Published plans, tiers and prices.
 
-**Human URL:** [https://www.cantor.com](https://www.cantor.com)
+- [Cantor Fitzgerald Plans Pricing](https://apis.io/plans/cantor-fitzgerald/cantor-fitzgerald-plans-pricing/)
 
-#### Tags
-Real Estate Finance, Commercial Mortgages, CMBS, Financial Services
+#### Rate limits (1)
 
-### Cantor Equity Partners (SPAC Platform)
-Cantor's blank-check / SPAC vehicle franchise (CEP, CEP II, Cantor Fitzgerald Realty SPACs). The 2025 flagship transaction is the announced merger of Cantor Equity Partners with Twenty One Capital — a Bitcoin-native treasury company backed by Tether, Bitfinex, and SoftBank, intended to list as XXI.
+Published request limits.
 
-**Human URL:** [SEC EDGAR — Cantor Equity Partners](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=cantor+equity+partners)
+- [Cantor Fitzgerald Rate Limits](https://apis.io/rate-limits/cantor-fitzgerald/cantor-fitzgerald-rate-limits/)
 
-#### Tags
-SPAC, Investment Banking, Capital Markets, Cryptocurrency
+#### FinOps (1)
 
-### Cantor Ventures
-Corporate-venture and enterprise-development arm. Incubates and owns businesses including Hollywood Stock Exchange and TopLine Game Labs.
+What the API costs to run, by operation.
 
-**Human URL:** [https://www.cantor.com](https://www.cantor.com)
+- [Cantor Fitzgerald Finops](https://apis.io/finops/cantor-fitzgerald/cantor-fitzgerald-finops/)
 
-#### Tags
-Venture Capital, Corporate Development, Financial Services
+## Where to find this API
 
-### BGC Group (Affiliated)
-Publicly traded (NASDAQ: BGC) inter-dealer brokerage formed in 2004 when Cantor spun out its voice-brokerage business. Operates voice and electronic brokerage in rates, credit, FX, energy, equity derivatives, plus post-trade services. Current co-CEOs: John Abularrage, JP Aubin, Sean Windeatt.
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-**Human URL:** [https://www.bgcgroup.com](https://www.bgcgroup.com)
+- [Website](https://www.cantor.com)
 
-#### Tags
-Inter-Dealer Broker, Market Data, Fixed Income, FX, Energy, Financial Services
+## API Evangelist rating
 
-### Fenics Market Data (BGC)
-"The exclusive distributor of data for BGC Group, Inc. (NASDAQ: BGC) and its affiliates." Coverage: FX & money markets, rates, interest-rate options, inflation, fixed income, energy & commodities, equity derivatives. Delivery: streaming, intra-day, end-of-day, historical. No public REST/WebSocket API — entitlement and delivery negotiated under a market-data agreement.
+**Kin Score 13.5** — emerging · rubric 0.24.0 · scored 2026-10-17
 
-**Human URL:** [https://www.fenicsmd.com](https://www.fenicsmd.com)
-
-#### Tags
-Market Data, Real-Time Data, Historical Data, Fixed Income, FX, Energy, Financial Services
-
-### Newmark Group (Affiliated)
-Publicly traded (NASDAQ: NMRK) commercial real-estate services firm acquired by BGC in 2011 and spun out in 2017. Services: Capital Markets, Industrial and Logistics Services, Landlord Representation, Multifamily Capital Markets, Property Management, Retail Services, Tenant Representation, Valuation & Advisory.
-
-**Human URL:** [https://www.nmrk.com](https://www.nmrk.com)
-
-#### Tags
-Commercial Real Estate, Capital Markets, Real Estate Services, Financial Services
-
-### Hollywood Stock Exchange
-"The world's virtual entertainment stock market" — play-money prediction market founded in 1996 and owned by Cantor Fitzgerald. Consumer web front end, no documented public developer API.
-
-**Human URL:** [https://www.hsx.com](https://www.hsx.com)
-
-#### Tags
-Prediction Market, Entertainment, Gaming, Financial Services
-
-## Artifacts
-
-| Folder | Files |
+| Facet | Score |
 |---|---|
-| [`plans/`](plans/) | `cantor-fitzgerald-plans-pricing.yml` |
-| [`rate-limits/`](rate-limits/) | `cantor-fitzgerald-rate-limits.yml` |
-| [`finops/`](finops/) | `cantor-fitzgerald-finops.yml` |
-| [`vocabulary/`](vocabulary/) | `cantor-fitzgerald-vocabulary.yml` |
-| [`json-ld/`](json-ld/) | `cantor-fitzgerald-context.jsonld` |
+| Discoverability | 62.5 |
+| Contract quality | 10.7 |
+| Contract governance | 0.0 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 7.9 |
 
-No OpenAPI, AsyncAPI, JSON Schema, JSON Structure, examples, Spectral rules, or Naftiko capability artifacts are published in this repo — Cantor Fitzgerald exposes no public REST/WebSocket API and Fenics Market Data delivery is feed-based under entitlement, with no public protocol documentation to ground a spec.
+**Agent readiness 0.6** — human-only
 
-## Maintainers
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
 
-**FN:** Kin Lane
+**Regulatory alignment 21.3** — Securities & Market Data
 
-**Email:** info@apievangelist.com
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cantor-fitzgerald/](https://apis.io/providers/cantor-fitzgerald/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Cantor Fitzgerald: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/cantor-fitzgerald/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
