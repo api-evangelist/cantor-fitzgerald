@@ -130,6 +130,10 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.cantor.com)
+- [Documentation](https://www.cantor.com/our-company/who-we-are/)
+- [Support](https://www.cantor.com/contact-us/)
+- [Terms of service](https://www.cantor.com/terms-of-use/)
+- [Privacy policy](https://www.cantor.com/privacy-statement/)
 
 ## API Evangelist rating
 
